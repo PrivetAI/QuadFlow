@@ -8,7 +8,7 @@ struct Theme {
     static let magenta = Color(red: 255/255, green: 0/255, blue: 110/255)
     static let warmYellow = Color(red: 255/255, green: 214/255, blue: 0/255)
     static let lime = Color(red: 170/255, green: 255/255, blue: 0/255)
-    static let dimGray = Color(red: 58/255, green: 58/255, blue: 92/255)
+    static let dimGray = Color(red: 150/255, green: 160/255, blue: 185/255)
     static let cardBg = Color(red: 16/255, green: 32/255, blue: 56/255)
 
     static func colorFor(_ q: Quadrant) -> Color {

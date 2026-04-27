@@ -91,7 +91,7 @@ struct QuadFlowView: View {
                     .padding(.top, 8)
                     .padding(.leading, 8)
 
-                Text("\(tasks.count) tasks")
+                Text(tasks.count == 1 ? "1 task" : "\(tasks.count) tasks")
                     .font(.system(size: 9, weight: .medium))
                     .foregroundColor(color.opacity(0.6))
                     .padding(.leading, 8)
